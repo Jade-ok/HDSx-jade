@@ -121,9 +121,9 @@ ggplot(cycle_summary, aes(x = Cycle, y = mean_bmi, color = IncomeGroup, group = 
   )
 ```
 
-From 1999-2000 to 2021-2023, mean BMI rose by `r low_change` points in the low income group, `r mid_change` points in the middle income group, and `r high_change` points in the high income group (@tbl-bmi-change, @fig-bmi-trend). The rise was not limited to the low income group. In most cycles, the low and middle income groups were close to each other, and in every cycle, the high income group had the lowest mean BMI.
+From 1999-2000 to 2021-2023, mean BMI rose by `r low_change` points in the low income group, `r mid_change` points in the middle income group, and `r high_change` points in the high income group (@tbl-bmi-change, @fig-bmi-trend).
 
-For the program manager, this means that in this dataset, BMI rose in all three income groups by similar amounts. A program that focuses only on low-income adults would leave out middle-income adults, whose average BMI rose by a similar amount and stayed close to the low income group. These results describe changes in group averages. They do not show that income causes weight gain or which group would benefit most from a program.
+For the program manager, the main finding is that mean BMI rose by similar amounts across all three income groups. The low and middle income groups had similar mean BMI values in most survey cycles, while the high income group consistently had lower values. These findings suggest that the rise in mean BMI is not limited to low-income adults. However, these results alone cannot determine whether the program should focus only on low-income adults. They describe changes in group averages and do not show that income causes weight gain or which group would benefit most from the program.
 
 ## Limitations
 
